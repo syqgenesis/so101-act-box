@@ -1,0 +1,10 @@
+dataset,kind,episodes,frames
+box_5ep_20261115_054448,raw_recording,5,4235
+box_10ep_20261115_072048,raw_recording,10,7193
+box_20ep_20261115_072819,raw_recording,20,11763
+box_20ep_b_20261115_080959,raw_recording,20,10689
+box_9ep,merged,9,6528
+box_16ep,merged,16,8063
+box_18ep,merged,18,10035
+box_27ep,merged,27,16563
+box_43ep,merged,43,24626
